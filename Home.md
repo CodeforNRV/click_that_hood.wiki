@@ -1,0 +1,1 @@
+Welcome to the click_that_hood wiki!
