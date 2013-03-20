@@ -63,9 +63,9 @@ Export the data to a GeoJSON file by using *Options > Export…* in the upper ri
 ---
 ---
 
-### 4. Test the data
+### 4. Validate the data
 
-Run the built-in validator that checks the metadata and geodata files for common problems.
+Run the built-in validator that checks the metadata and neighborhood data files for common problems.
 
 `node bin/validator.js CITY-ID`
 
@@ -76,7 +76,7 @@ If there are any problems, please fix them. You will need to restart the Node se
 ---
 ---
 
-**5. Test the game**
+### 5. Test the game
 
 5.1. Check whether your new city displays correctly on the homepage at http://127.0.0.1:8000.
 
@@ -87,4 +87,4 @@ If you see any weirdness or unexpected issues, [let us know](mailto:click-that-h
 ---
 ---
 
-**6. Send us your pull request!**
+### 6. Send us your pull request!
