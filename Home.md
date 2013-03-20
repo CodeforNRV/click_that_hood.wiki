@@ -1,2 +1,2 @@
 * Contact us via [Twitter](http://www.twitter.com/mwichary) or [email](mailto:click-that-hood-discuss@codeforamerica.org)
-* Learn [how to add a new city](https://github.com/codeforamerica/click_that_hood/wiki/How-to-add-a-city-to-Click-That-%E2%80%99Hood!)
+* Learn [how to add a new city](https://github.com/codeforamerica/click_that_hood/wiki/How-to-add-a-city-to-Click-That-%E2%80%99Hood)
