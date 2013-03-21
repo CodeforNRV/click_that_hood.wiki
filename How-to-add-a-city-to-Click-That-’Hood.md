@@ -1,4 +1,4 @@
-(Any problems with these instructions? Contact click-that-hood-discuss@codeforamerica.org).
+(Any problems with these instructions? Contact click-that-hood@codeforamerica.org).
 
 
 ---
@@ -13,7 +13,7 @@ Search for an open data portal for your city. Try to find a file with neighborho
 
 ### 2. Check and process the neighborhood file
 
-If you can’t code, send the file and the URL to the page you got it from to us at [click-that-hood-discuss@codeforamerica.org](click-that-hood-discuss@codeforamerica.org). You’re done.
+If you can’t code, send the file and the URL to the page you got it from to us at [click-that-hood@codeforamerica.org](click-that-hood@codeforamerica.org). You’re done.
 
 If you know how to code, read on…
 
@@ -82,7 +82,7 @@ If there are any problems, please fix them. You will need to restart the Node se
 
 5.2. Choose your city, start a difficult game, and finish it once.
 
-If you see any weirdness or unexpected issues, [let us know](mailto:click-that-hood-discuss@codeforamerica.org). 
+If you see any weirdness or unexpected issues, [let us know](mailto:click-that-hood@codeforamerica.org). 
 
 ---
 ---
