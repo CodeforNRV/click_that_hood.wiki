@@ -52,7 +52,7 @@ Export the data to a GeoJSON file by using *Options > Export…* in the upper ri
 
 3.1. Clone the Click That ’Hood repository on GitHub and set it up on your machine using [these instructions](https://github.com/codeforamerica/click_that_hood/blob/master/README.md).
 
-3.2. Test whether the game works correctly by going to http://127.0.0.1:8000
+3.2. Test whether the game works correctly by going to http://127.0.0.1:8020
 
 3.3. Copy the GeoJSON file you exported in step 2.3 to the `public/data` directory, and rename it as `CITY-ID.geojson` (all lowercase), where `CITY-ID` is a unique lowercase identifier of your city (e.g. `san-francisco` or `brooklyn`).
 
@@ -78,7 +78,7 @@ If there are any problems, please fix them. You will need to restart the Node se
 
 ### 5. Test the game
 
-5.1. Check whether your new city displays correctly on the homepage at http://127.0.0.1:8000.
+5.1. Check whether your new city displays correctly on the homepage at http://127.0.0.1:8020.
 
 5.2. Choose your city, start a difficult game, and finish it once.
 
