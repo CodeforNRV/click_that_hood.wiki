@@ -43,7 +43,7 @@ You don’t have to worry about tiny/hard to click neighborhoods as Click That �
 
 **2.3. Export the neighborhood data**
 
-Export the data to a GeoJSON file by using *Options > Export…* in the upper right corner menu.
+Export the data to a GeoJSON file by using *Edit > Export…* in the upper right corner menu.
 
 ---
 ---
