@@ -1,0 +1,5 @@
+Are you interested in playing the game with new data? If you think you might know what you're doing, you can follow the instructions over on the [original project's wiki](https://github.com/codeforamerica/click_that_hood/wiki/How-to-add-a-city-to-Click-That-%E2%80%99Hood). Just make sure if you want to add it to our Click-that-'burg version, you want to clone this repository and not theirs. 
+
+Feel free to head over to the [idea issue](https://github.com/CodeforNRV/click_that_hood/issues/4) if you want to submit your idea for us to add, or find one to work on and help us out!
+
+We are a [volunteer group](https://codefornrv.org) of coders and civic activists that create apps like this (and ones that are less fun, but more useful!). Come join us for one of our [meetups](http://www.meetup.com/CodeforNRV/) and get involved!
